@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Varsh Pulakala | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#4f46e5;--dark:#0f172a;--light:#f8fafc;--gray:#64748b}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:var(--light);color:var(--dark);line-height:1.6;scroll-behavior:smooth}
+a{text-decoration:none;color:var(--primary)}
+
+/* HEADER */
+header{background:linear-gradient(135deg,#0f172a,#1e293b);color:white;padding:60px 20px;text-align:center;position:relative;overflow:hidden}
+.profile-img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid white;box-shadow:0 10px 25px rgba(0,0,0,.3);animation:float 4s ease-in-out infinite}
+header h1{font-size:2.6rem;margin-top:15px;animation:fadeDown 1s ease}
+header p{color:#cbd5f5;margin-top:10px;animation:fadeUp 1.2s ease}
+
+/* NAV */
+nav{background:white;display:flex;justify-content:center;gap:25px;padding:15px;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:10}
+nav a{font-weight:500;color:var(--dark);transition:.3s}
+nav a:hover{color:var(--primary);transform:translateY(-2px)}
+
+/* SECTIONS */
+section{max-width:1000px;margin:70px auto;padding:0 20px;opacity:0;transform:translateY(40px);transition:all .8s ease}
+section.show{opacity:1;transform:translateY(0)}
+.section-title{font-size:1.8rem;margin-bottom:20px;border-left:5px solid var(--primary);padding-left:10px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:white;padding:20px;border-radius:14px;box-shadow:0 10px 25px rgba(0,0,0,.08);transition:.35s}
+.project-img{width:100%;height:160px;object-fit:cover;border-radius:10px;margin-bottom:12px}
+.card:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 18px 40px rgba(0,0,0,.15)}
+
+.skills span{display:inline-block;background:#eef2ff;color:#3730a3;padding:6px 12px;border-radius:20px;margin:5px;font-size:.9rem;transition:.3s}
+.skills span:hover{background:var(--primary);color:white;transform:scale(1.1)}
+
+footer{background:var(--dark);color:white;text-align:center;padding:25px;margin-top:50px}
+.btn{display:inline-block;margin-top:15px;padding:10px 18px;background:var(--primary);color:white;border-radius:8px;transition:.3s}
+.btn:hover{transform:scale(1.08);box-shadow:0 8px 20px rgba(79,70,229,.4)}
+
+/* ANIMATIONS */
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+
+<header>
+<img src="/Users/laxmi/Downloads/varsh protfolio.jpeg" alt="Profile Photo" class="profile-img">
+<h1>Varsh Pulakala</h1>
+<p>Computer Science Engineering Student | Problem Solver | Data & Software Enthusiast</p>
+<a class="btn" href="mailto:vaarsh17@gmail.com">Contact Me</a>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<p>I am a Computer Science Engineering student passionate about problem-solving, software development, and data analysis. I enjoy building real-world applications using C++ and Python, and analyzing data to extract meaningful insights.</p>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills</h2>
+
+<style>
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:18px;margin:15px 0}
+.skill-item{background:white;border-radius:12px;padding:14px;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.08);transition:.35s}
+.skill-item img{width:48px;height:48px;margin-bottom:8px;transition:.4s}
+.skill-item:hover{transform:translateY(-6px) scale(1.04);box-shadow:0 18px 35px rgba(0,0,0,.15)}
+.skill-item:hover img{transform:rotate(8deg) scale(1.15)}
+.skill-title{font-weight:600;margin-top:4px}
+</style>
+
+<h3>Languages</h3>
+<div class="skill-grid">
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"><div class="skill-title">C++</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"><div class="skill-title">C</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"><div class="skill-title">Java</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"><div class="skill-title">Python</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"><div class="skill-title">SQL</div></div>
+</div>
+
+<h3>Frameworks & Libraries</h3>
+<div class="skill-grid">
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"><div class="skill-title">HTML</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"><div class="skill-title">CSS</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"><div class="skill-title">NumPy</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"><div class="skill-title">Pandas</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg"><div class="skill-title">Matplotlib</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg"><div class="skill-title">Sklearn</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"><div class="skill-title">Seaborn</div></div>
+</div>
+
+<h3>Tools</h3>
+<div class="skill-grid">
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg"><div class="skill-title">Oracle</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"><div class="skill-title">SSMS</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"><div class="skill-title">VS Code</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg"><div class="skill-title">IntelliJ</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg"><div class="skill-title">Eclipse</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/powerbi.svg"><div class="skill-title">Power BI</div></div>
+<div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/microsoftexcel.svg"><div class="skill-title">Excel</div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+<div class="cards">
+<div class="card">
+<img src="project1.jpg" alt="Car Parking Project" class="project-img">
+<h3>Car Parking Management System</h3>
+<p>Developed a parking system in C++ with real‑time slot tracking, revenue calculation, and persistent storage using file handling.</p>
+<p><b>Tech:</b> C++, OOP, DSA</p>
+</div>
+<div class="card">
+<img src="project2.jpg" alt="Data Analysis Project" class="project-img">
+<h3>Adidas Retail Data Analysis</h3>
+<p>Performed statistical analysis and visualization to discover sales patterns and product performance trends.</p>
+<p><b>Tech:</b> Python, Pandas, NumPy, Seaborn</p>
+</div>
+</div>
+</section>
+
+<section id="education">
+<h2 class="section-title">Education</h2>
+<div class="card"><h3>B.Tech – Computer Science & Engineering</h3><p>Lovely Professional University, Punjab (2023 – Present)</p></div>
+<div class="card"><h3>Intermediate</h3><p>Sri Chaitanya Jr College – 82%</p></div>
+<div class="card"><h3>High School</h3><p>J.M.J EM School – 66%</p></div>
+</section>
+
+<section id="certificates">
+<h2 class="section-title">Certificates & Achievements</h2>
+<ul>
+<li>Build Generative AI Apps and Solutions – Infosys</li>
+<li>ChatGPT, Gen AI & LLM – Infosys</li>
+<li>FreeCodeCamp Responsive Web Design</li>
+<li>Solved 50+ LeetCode Problems</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<style>
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.contact-card{display:flex;align-items:center;gap:12px;background:white;padding:16px;border-radius:14px;box-shadow:0 10px 25px rgba(0,0,0,.08);transition:.35s;cursor:pointer;color:var(--dark);text-decoration:none}
+.contact-card:visited{color:var(--dark)}
+.contact-card img{width:34px;height:34px;transition:.35s;cursor:pointer}
+
+.contact-card:hover{transform:translateY(-6px) scale(1.03);box-shadow:0 18px 40px rgba(0,0,0,.15)}
+.contact-card:hover img{transform:scale(1.15) rotate(6deg)}
+.contact-text{color:var(--dark)}
+.contact-text span{color:var(--primary);font-weight:500}
+</style>
+
+<div class="contact-grid">
+<a class="contact-card" href="#" title="Add your email link here">
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="email">
+<div class="contact-text">Email</div>
+</a>
+
+<a class="contact-card" href="#" title="Add your phone link here">
+<img src="https://img.icons8.com/ios-filled/100/000000/phone.png" alt="phone">
+<div class="contact-text">Phone</div>
+</a>
+
+<a class="contact-card" href="#" target="_blank" title="Add your LinkedIn link here">
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="linkedin">
+<div class="contact-text">LinkedIn</div>
+</a>
+
+<a class="contact-card" href="#" target="_blank" title="Add your GitHub link here">
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="github">
+<div class="contact-text">GitHub</div>
+</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Varsh Pulakala | Portfolio Website</p>
+</footer>
+
+<script>
+const sections=document.querySelectorAll('section');
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add('show')}
+ })
+},{threshold:.2});
+sections.forEach(sec=>observer.observe(sec));
+</script>
+
+</body>
+</html>
